@@ -1,3 +1,28 @@
+# YarnQualityInsightMesh
+
+**Yarn-quality intelligence that predicts and explains production variation using incoming-material properties, machine settings, process conditions, and operator context to support continuous quality improvement beyond laboratory testing.**
+
+**Stage:** Concept and discovery. This repository does not evidence an implemented product, customer deployment, production integration, pilot, or validated prediction accuracy.
+
+## Product direction
+
+YarnQualityInsightMesh explores how authorized material, machine, process, and operator-context information could help quality and process professionals understand and investigate yarn-production variation. Predictions and explanations are intended as decision support for human-led continuous improvement.
+
+It is not a replacement for laboratory testing or quality approval, a certification system, or an automatic machine-control product. Operator context must not become individual productivity scoring, covert monitoring, or employment decision-making.
+
+## Product documentation
+
+- [Product overview](docs/product-overview.md)
+- [Capability scope](docs/capability-scope.md)
+- [Competitor review](docs/competitor-review.md)
+- [Naming and brand status](docs/naming-and-brand.md)
+- [Product discovery questions](docs/product-discovery-questions.md)
+- [Documentation index](docs/documentation-index.md)
+
+The first yarn/process segment, quality outcomes, data sources, prediction target, evaluation method, and commercial model remain open. No architecture, model, technology, storage, deployment, or implementation decision is approved by these documents.
+
+---
+
 # GitHub Repository Bootstrap
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
