@@ -14,6 +14,7 @@ It is not a replacement for laboratory testing or quality approval, a certificat
 
 - [Product overview](docs/product-overview.md)
 - [Capability scope](docs/capability-scope.md)
+- [Product readiness and validation gates](docs/PRODUCT-READINESS.md)
 - [Competitor review](docs/competitor-review.md)
 - [Naming and brand status](docs/naming-and-brand.md)
 - [Product discovery questions](docs/product-discovery-questions.md)
